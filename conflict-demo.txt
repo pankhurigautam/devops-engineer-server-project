@@ -1,1 +1,2 @@
 Project status: Development active
+Monitoring status: Enabled
