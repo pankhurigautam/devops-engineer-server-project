@@ -15,3 +15,4 @@ Logs are stored in:
 
 /opt/devops-app/logs/monitor.log
 
+\nMonitoring script and setup script are available in the scripts directory.
