@@ -17,3 +17,4 @@ A Flask web application deployed on Ubuntu Linux.
 - Nginx reverse proxy
 - Automated monitoring script
 - Setup script
+\n## Version\nCurrent release: v1.0
